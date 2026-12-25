@@ -1,70 +1,67 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Pro Apps</title>
-<meta name="claude:search" content="Home page for Pro Apps, a family of four Indian web apps: MarketVedaPro, CVBuddyPro, Lead Agent and ShopDesk. Four tappable phones open each app, then every app is explained with a preview and three illustrated steps. Deep midnight blue with bright drawings. App directory, app launcher, product landing page.">
-<meta name="description" content="Pro Apps makes simple apps for India: MarketVedaPro for stocks and IPOs, CVBuddyPro for resumes, Lead Agent for finding clients, ShopDesk for shop billing.">
+<meta name="claude:search" content="Home page for Pro Apps, the apps built by Veerasankar Vanapalli: MarketVedaPro, CVBuddyPro, Lead Agent and ShopDesk. Visitors open an app from a tinted card, then scroll phone screenshots and drawings that explain what each app does. Near-black page with cream serif headings. App directory, developer portfolio.">
+<meta name="description" content="Pro Apps by Veerasankar Vanapalli: MarketVedaPro for stocks and IPOs, CVBuddyPro for resumes, Lead Agent for finding clients, ShopDesk for shop billing.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0a1230">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%236ba5ff'/%3E%3Cg fill='%230a1230'%3E%3Crect x='8' y='8' width='7' height='7' rx='2'/%3E%3Crect x='17' y='8' width='7' height='7' rx='2'/%3E%3Crect x='8' y='17' width='7' height='7' rx='2'/%3E%3Ccircle cx='20.5' cy='20.5' r='3.5'/%3E%3C/g%3E%3C/svg%3E">
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0c0d10">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23f2efe6'/%3E%3Cg fill='%2314120d'%3E%3Crect x='8' y='8' width='7' height='7' rx='2'/%3E%3Crect x='17' y='8' width='7' height='7' rx='2'/%3E%3Crect x='8' y='17' width='7' height='7' rx='2'/%3E%3C/g%3E%3Ccircle cx='20.5' cy='20.5' r='3.5' fill='%23f0a541'/%3E%3C/svg%3E">
 <style>
-:root{color-scheme:dark;--bg:#0a1230;--panel:#121d45;--deep:#0d1638;--line:#28376b;--ink:#f3f6ff;--soft:#b3bfe0;--blue:#6ba5ff;--mint:#63e2c2;--gold:#ffc96f}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Geist,Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3,p,ul,ol{margin:0}h1,h2,h3{font-weight:600;letter-spacing:-.03em;line-height:1.08;text-wrap:balance}
+@font-face{font-family:Martel;src:url(fonts/Martel-ExtraBold.woff) format('woff');font-weight:700 900;font-display:swap}
+@font-face{font-family:Hind;src:url(fonts/Hind-Regular.woff) format('woff');font-weight:400;font-display:swap}
+@font-face{font-family:Hind;src:url(fonts/Hind-SemiBold.woff) format('woff');font-weight:600;font-display:swap}
+:root{color-scheme:dark;--bg:#0c0d10;--sf:#15171c;--ln:#2a2c33;--ink:#f2efe6;--mut:#b0ada4;--c:#a99bff}
+.mv{--c:#a99bff;--t:#1b1a27}.cv{--c:#6f9bff;--t:#141b2b}.la{--c:#e6bd6a;--t:#211c13}.sd{--c:#4fd39a;--t:#12211b}
+*{box-sizing:border-box;margin:0;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.55 Hind,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:Martel,Georgia,serif;font-weight:800;line-height:1.16;letter-spacing:-.01em;text-wrap:balance}
 a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
-.w{max-width:1200px;margin:auto;padding-inline:clamp(16px,4vw,32px)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:16px;background:var(--blue);color:#07102b;font-weight:600;font-size:18px;transition:background .2s}
-.btn:hover{background:#94bfff}.btn svg,.open svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:12px}
+.w{max-width:1160px;margin:auto;padding-inline:clamp(16px,4vw,32px)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:2px 22px 0;border-radius:14px;background:var(--ink);color:#14120d;font-weight:600;font-size:17px;transition:background .2s}.btn:hover{background:#fff}
+svg.ar{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+:focus-visible{outline:2px solid var(--c);outline-offset:3px;border-radius:12px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style></head><body>
 
 <style>
-.hero{background:radial-gradient(56% 44% at 50% 54%,#234b9e 0,transparent 100%),var(--bg);padding-bottom:clamp(40px,6vw,72px)}
-header{display:flex;align-items:center;justify-content:space-between;height:76px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:21px;letter-spacing:-.02em}
-header>a:last-child{color:var(--soft);min-height:44px;display:flex;align-items:center}header>a:last-child:hover{color:var(--ink)}
-.head{text-align:center;padding:clamp(20px,3.5vw,44px) 0 clamp(28px,4vw,44px)}
-h1{font-size:clamp(36px,5.4vw,62px)}.head p{color:var(--soft);font-size:clamp(17px,2vw,20px);margin-top:14px}
-.phones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,26px)}
-.go{display:flex;flex-direction:column;align-items:center;text-align:center;transition:transform .25s}
-.go:hover{transform:translateY(-8px)}
-.scr{width:100%;max-width:236px;aspect-ratio:10/15.2;overflow:hidden;padding:6px 6px 0;border-radius:32px 32px 0 0;background:#050918;box-shadow:0 0 0 1px #3a4c88;-webkit-mask:linear-gradient(#000 82%,transparent);mask:linear-gradient(#000 82%,transparent)}
-.scr img{width:100%;height:auto;border-radius:26px 26px 0 0}
-.go>.ic{width:68px;border-radius:23%;margin-top:-38px;position:relative;box-shadow:0 0 0 4px var(--bg)}
-.go b{font-weight:600;font-size:20px;margin-top:12px;letter-spacing:-.02em}.go span{color:var(--soft);font-size:16px;line-height:1.35}
-.go .open{display:inline-flex;align-items:center;gap:8px;margin-top:14px;min-height:46px;padding:0 20px;border-radius:14px;background:var(--blue);color:#07102b;font-weight:600}
-.go:hover .open{background:#94bfff}
-@media(max-width:760px){.phones{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:34px}.scr{aspect-ratio:10/11.5;border-radius:26px 26px 0 0}.scr img{border-radius:20px 20px 0 0}.go b{font-size:18px}}
+header{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font:800 20px/1 Martel,Georgia,serif}.logo span{padding-top:5px}
+header>a:last-child{min-height:44px;display:flex;align-items:center;color:var(--mut)}header>a:last-child:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(28px,5vw,64px);align-items:center;padding-block:clamp(20px,4vw,56px) clamp(56px,7vw,96px)}
+h1{font-size:clamp(36px,5vw,58px)}.hero p{color:var(--mut);font-size:19px;margin-top:16px;max-width:36ch}.hero p b{color:var(--ink);font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.tile{display:flex;flex-direction:column;background:var(--t);border:1px solid color-mix(in srgb,var(--c) 38%,transparent);border-radius:22px;padding:clamp(15px,2vw,22px);transition:border-color .2s,transform .2s}
+.tile:hover{border-color:var(--c);transform:translateY(-4px)}
+.tile img{width:clamp(56px,6vw,72px);border-radius:23%;margin-bottom:16px}
+.tile b{font-weight:600;font-size:20px;line-height:1.25}.tile span{color:var(--mut);font-size:16px;line-height:1.35}
+.tile i{font-style:normal;font-weight:600;color:var(--c);display:flex;align-items:center;gap:7px;margin-top:auto;padding-top:16px}
+@media(max-width:800px){.hero{grid-template-columns:minmax(0,1fr)}}
 </style>
-<div class="hero" id="top"><div class="w"><header><a class="logo" href="#top"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#6ba5ff"/><g fill="#0a1230"><rect x="8" y="8" width="7" height="7" rx="2"/><rect x="17" y="8" width="7" height="7" rx="2"/><rect x="8" y="17" width="7" height="7" rx="2"/><circle cx="20.5" cy="20.5" r="3.5"/></g></svg>Pro Apps</a><a href="#contact">Contact</a></header>
-<div class="head"><h1>Tap an app and start</h1><p>Four simple apps, made in India. All free to start.</p></div>
-<div class="phones" id="phones"></div></div></div>
+<div class="w" id="top"><header><a class="logo" href="#top"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#f2efe6"/><g fill="#14120d"><rect x="8" y="8" width="7" height="7" rx="2"/><rect x="17" y="8" width="7" height="7" rx="2"/><rect x="8" y="17" width="7" height="7" rx="2"/></g><circle cx="20.5" cy="20.5" r="3.5" fill="#f0a541"/></svg><span>Pro Apps</span></a><a href="#contact">Contact</a></header>
+<div class="hero"><div><h1>Useful apps, made in India</h1><p>Built and run by <b>Veerasankar Vanapalli</b>. Tap an app to open it, or scroll down to see what each one does.</p></div><div class="tiles" id="tiles"></div></div></div>
 
 <style>
-main{padding-block:clamp(48px,7vw,88px);display:grid;gap:clamp(28px,4vw,48px)}
-.app{background:var(--panel);border-radius:clamp(24px,3vw,36px);padding:clamp(20px,4vw,52px)}
-.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.app:nth-child(even) .pic{order:-1}
-.name{display:flex;align-items:center;gap:12px;font-weight:600;font-size:19px}.name img{width:48px;border-radius:23%}
-h2{font-size:clamp(29px,3.6vw,42px);margin:20px 0 14px}.intro p{color:var(--soft);font-size:18px}
-.intro .btn{margin-top:26px}.pic img{width:100%;height:auto;aspect-ratio:458/300;object-fit:cover;border-radius:22px}
-.steps{list-style:none;padding:0;margin-top:clamp(28px,4vw,48px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.steps li{background:var(--deep);border-radius:22px;padding:18px 20px 24px}
-.steps svg{display:block;width:100%;max-width:260px;height:auto;margin:0 auto 14px}
-h3{font-size:20px;margin-bottom:6px}.steps p{color:var(--soft);font-size:16px;line-height:1.45}
-.also{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px 10px;padding:0;list-style:none}
-.also li{border:1px solid var(--line);border-radius:12px;padding:7px 13px;font-size:16px}
-.note{color:var(--soft);font-size:15px;margin-top:18px}
-@media(max-width:800px){.intro,.steps{grid-template-columns:minmax(0,1fr)}.app:nth-child(even) .pic{order:0}}
-footer{border-top:1px solid var(--line)}footer .w{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;padding-block:44px}
-footer h2{margin:0;font-size:28px}footer p{color:var(--soft);margin-top:6px}footer a{font-size:19px;font-weight:600;color:var(--blue);text-decoration:underline;text-underline-offset:6px;overflow-wrap:anywhere}
+.app{border-top:1px solid var(--ln);padding-block:clamp(48px,7vw,92px)}
+.intro{display:grid;grid-template-columns:minmax(0,1.25fr) auto;gap:20px 48px;align-items:end}
+.name{display:flex;align-items:center;gap:12px;font-weight:600;font-size:19px;color:var(--c)}.name img{width:48px;border-radius:23%}
+h2{font-size:clamp(28px,3.7vw,42px);margin:18px 0 10px}.intro p{color:var(--mut);font-size:18px;max-width:62ch}
+.shots{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:34px;padding-bottom:14px;scrollbar-width:thin;scrollbar-color:var(--ln) transparent}
+figure{flex:0 0 max(216px,calc((100% - 54px)/4));scroll-snap-align:start}
+figure img{width:100%;height:auto;border-radius:22px;border:1px solid color-mix(in srgb,var(--c) 34%,transparent)}
+figcaption b,.st b{display:block;font-weight:600;font-size:19px;line-height:1.3}figcaption b{margin-top:14px}figcaption,.st p{color:var(--mut);font-size:16px;line-height:1.42}figcaption b,.st b{color:var(--ink)}
+.nav{display:flex;gap:10px;margin-top:10px}.nav button{width:46px;height:46px;border-radius:14px;border:1px solid var(--ln);background:var(--sf);color:var(--ink);display:grid;place-items:center;cursor:pointer}.nav button:hover{border-color:var(--c)}
+.how{display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:36px;align-items:center}.how>img{width:100%;height:auto;border-radius:26px;border:1px solid color-mix(in srgb,var(--c) 34%,transparent)}
+.st{list-style:none;padding:0;display:grid;gap:14px}.st li{display:grid;grid-template-columns:minmax(0,216px) minmax(0,1fr);gap:26px;align-items:center;background:var(--t);border:1px solid color-mix(in srgb,var(--c) 26%,transparent);border-radius:22px;padding:16px 24px 16px 18px}.st svg{display:block;width:100%;height:auto}.st p{margin-top:4px;font-size:17px}
+.note{color:var(--mut);font-size:15px;margin-top:20px}
+@media(max-width:800px){.intro{grid-template-columns:minmax(0,1fr)}.how{grid-template-columns:minmax(0,1fr)}.how>img{max-width:260px;margin:auto}figure{flex-basis:68%}.nav{display:none}}
+@media(max-width:520px){.st li{grid-template-columns:minmax(0,1fr);gap:12px;padding:18px}.st svg{max-width:230px;margin:auto}}
+footer{border-top:1px solid var(--ln)}footer .w{display:flex;flex-wrap:wrap;gap:22px 48px;justify-content:space-between;align-items:end;padding-block:clamp(40px,5vw,64px)}
+footer h2{margin:0 0 8px;font-size:30px}footer p{color:var(--mut)}footer a{font-weight:600;text-decoration:underline;text-decoration-color:#f0a541;text-underline-offset:6px;overflow-wrap:anywhere}footer p a{color:var(--ink)}.mail{font-size:20px}
 </style>
-<main class="w" id="apps"></main>
-<footer id="contact"><div class="w"><div><h2>Need help with an app?</h2><p>© 2026 Pro Apps</p></div><a href="mailto:support.proapps@gmail.com">support.proapps@gmail.com</a></div></footer>
+<main id="apps"></main>
+<footer id="contact"><div class="w"><div><h2>Need help with an app?</h2><p>Pro Apps is by <a href="https://veerasankar.com">Veerasankar Vanapalli</a></p></div><a class="mail" href="mailto:support.proapps@gmail.com">support.proapps@gmail.com</a></div></footer>
 <script>{
-const B='#6ba5ff',M='#63e2c2',G='#ffc96f',W='#eef3ff',D='#26376f',R='#ff8f86',N='#0a1230';
+const B='var(--c)',M='#4fd39a',G='#f0a541',W='#f2efe6',D='#32343d',R='#ff7a85',N='#14151a';
 const r=(x,y,w,h,f,q=4)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${q}" fill="${f}"/>`;
 const c=(x,y,q,f)=>`<circle cx="${x}" cy="${y}" r="${q}" fill="${f}"/>`;
 const l=(d,s,w=5)=>`<path d="${d}" fill="none" stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
@@ -74,32 +71,30 @@ const shop=(x,y,f)=>r(x,y+14,44,30,W,3)+`<path d="M${x-4} ${y+16}l6-16h40l6 16z"
 const box=(x,y)=>r(x,y,34,28,G,3)+r(x+13,y,8,12,'#d99b3b',0);
 const draw={
 m1:r(14,12,212,116,D,14)+candle(34,68,30,R)+candle(64,58,34,M)+candle(94,66,24,R)+candle(124,46,36,M)+candle(154,36,34,M)+candle(184,28,38,M),
-m2:r(24,16,150,108,W,12)+r(38,30,60,9,N)+r(38,46,36,7,'#a9b6da')+l('M38 104l24-18 20 8 26-26 22 6 28-20','#1c9b7c',5)+c(174,84,31,N)+c(174,84,24,'#bcd6ff')+l('M162 90l9-9 7 5 9-11','#1f4fb8',4)+l('M196 106l18 18',G,10),
-m3:r(20,18,98,104,W,12)+r(20,18,98,28,B,12)+r(20,34,98,12,B,0)+t(69,39,'IPO',18,N)+[60,80,100].map((y,i)=>c(38,y,7,i<2?M:'#c5cfea')+r(52,y-4,50,8,'#c5cfea')).join('')+'<path d="M142 118l8-28h40l8 28zM174 86l7-24h34l7 24z" fill="#ffc96f"/><path d="M150 90h40l3 10h-46zM181 62h34l2 8h-38z" fill="#ffe2ad"/>',
-c1:r(48,8,108,124,W,10)+c(74,36,14,B)+r(96,26,46,8,N)+r(96,40,32,7,'#a9b6da')+[64,78,92,106].map((y,i)=>r(62,y,[80,66,76,48][i],7,'#c5cfea')).join('')+'<path d="M186 34l16 12-46 62-20 8 4-21z" fill="#ffc96f"/><path d="M140 95l16 13-20 8z" fill="#ffe2ad"/>',
+m2:r(24,16,150,108,W,12)+r(38,30,60,9,N)+r(38,46,36,7,'#b9b5a8')+l('M38 104l24-18 20 8 26-26 22 6 28-20','#1c9b7c',5)+c(174,84,31,N)+c(174,84,24,'#bcd6ff')+l('M162 90l9-9 7 5 9-11','#1f4fb8',4)+l('M196 106l18 18',G,10),
+m3:r(20,18,98,104,W,12)+r(20,18,98,28,B,12)+r(20,34,98,12,B,0)+t(69,39,'IPO',18,N)+[60,80,100].map((y,i)=>c(38,y,7,i<2?M:'#cfcabc')+r(52,y-4,50,8,'#cfcabc')).join('')+'<path d="M142 118l8-28h40l8 28zM174 86l7-24h34l7 24z" fill="#ffc96f"/><path d="M150 90h40l3 10h-46zM181 62h34l2 8h-38z" fill="#ffe2ad"/>',
+c1:r(48,8,108,124,W,10)+c(74,36,14,B)+r(96,26,46,8,N)+r(96,40,32,7,'#b9b5a8')+[64,78,92,106].map((y,i)=>r(62,y,[80,66,76,48][i],7,'#cfcabc')).join('')+'<path d="M186 34l16 12-46 62-20 8 4-21z" fill="#ffc96f"/><path d="M140 95l16 13-20 8z" fill="#ffe2ad"/>',
 c2:l('M54 108A66 66 0 0 1 186 108',D,20)+l('M54 108A66 66 0 0 1 158 56',M,20)+c(120,108,9,W)+l('M120 108l28-36',W,6)+l('M184 34l9 9 17-20',G,7),
-c3:r(18,18,124,56,B,16)+'<path d="M40 70v22l24-22z" fill="#6ba5ff"/>'+r(36,34,86,8,N)+r(36,50,56,8,N)+r(102,70,120,52,W,16)+'<path d="M200 118v18l-24-18z" fill="#eef3ff"/>'+[0,1,2,3,4,5,6].map(i=>r(122+i*12,96-[6,13,20,10,18,12,6][i],6,2*[6,13,20,10,18,12,6][i],'#1c9b7c',3)).join(''),
-l1:r(12,14,216,114,D,14)+l('M12 92L228 62M92 14l24 114M176 14l-14 114','#3d5194',4)+shop(28,38,M)+shop(168,76,B)+'<path d="M136 24a22 22 0 0 1 22 22c0 16-22 38-22 38s-22-22-22-38a22 22 0 0 1 22-22z" fill="#ffc96f"/>'+c(136,46,9,N),
+c3:r(18,18,124,56,B,16)+'<path d="M40 70v22l24-22z" fill="var(--c)"/>'+r(36,34,86,8,N)+r(36,50,56,8,N)+r(102,70,120,52,W,16)+'<path d="M200 118v18l-24-18z" fill="#eef3ff"/>'+[0,1,2,3,4,5,6].map(i=>r(122+i*12,96-[6,13,20,10,18,12,6][i],6,2*[6,13,20,10,18,12,6][i],'#1c9b7c',3)).join(''),
+l1:r(12,14,216,114,D,14)+l('M12 92L228 62M92 14l24 114M176 14l-14 114','#4a4d58',4)+shop(28,38,M)+shop(168,76,B)+'<path d="M136 24a22 22 0 0 1 22 22c0 16-22 38-22 38s-22-22-22-38a22 22 0 0 1 22-22z" fill="#ffc96f"/>'+c(136,46,9,N),
 l2:r(30,14,180,88,M,18)+'<path d="M52 98v28l30-28z" fill="#63e2c2"/>'+r(50,32,92,9,N)+r(50,50,138,8,'#23806a')+r(50,66,120,8,'#23806a')+l('M160 86l6 6 11-13M171 90l3 2 11-13',N,3),
-l3:[18,56,94].map((y,i)=>r(18,y,150,30,i?D:W,9)+c(36,y+15,8,[M,B,'#5a6da8'][i])+r(52,y+11,[84,70,92][i],8,i?'#5a6da8':N)).join('')+'<path d="M196 36a20 20 0 0 1 20 20v20l8 12h-56l8-12V56a20 20 0 0 1 20-20z" fill="#ffc96f"/>'+c(196,95,7,G)+c(214,42,10,R),
-s1:r(36,26,120,88,W,10)+[0,1,2,3,4,5,6,7,8,9].map(i=>r(50+i*9.5,40,[3,6,2,5,3,7,2,4,6,3][i],48,N,0)).join('')+r(58,96,76,7,'#a9b6da')+l('M26 64h140',R,4)+'<path d="M176 42h32l12 22-12 20h-32z" fill="#6ba5ff"/>'+r(186,80,18,42,B,6),
-s2:'<path d="M40 8h100v118l-10-8-10 8-10-8-10 8-10-8-10 8-10-8-10 8-10-8-10 8z" fill="#eef3ff"/>'+[24,40,56].map(y=>r(54,y,42,7,'#a9b6da')+r(110,y,18,7,N)).join('')+t(90,98,'₹206',25,'#137a60')+r(154,24,66,28,B,9)+t(187,44,'UPI',15,N)+r(154,60,66,28,D,9)+t(187,80,'Cash',15,W)+r(154,96,66,28,D,9)+t(187,116,'Card',15,W),
-s3:r(20,62,140,6,'#5a6da8',3)+r(20,120,140,6,'#5a6da8',3)+box(28,34)+box(70,34)+box(28,92)+box(70,92)+box(112,92)+`<rect x="113" y="35" width="32" height="26" rx="3" fill="none" stroke="#8fa2dc" stroke-width="2" stroke-dasharray="5 4"/>`+c(196,72,28,M)+t(196,81,'46',25,N)+l('M154 40q28-14 38 0',G,4)};
-const arrow='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg>';
+l3:[18,56,94].map((y,i)=>r(18,y,150,30,i?D:W,9)+c(36,y+15,8,[M,B,'#7b7e8a'][i])+r(52,y+11,[84,70,92][i],8,i?'#7b7e8a':N)).join('')+'<path d="M196 36a20 20 0 0 1 20 20v20l8 12h-56l8-12V56a20 20 0 0 1 20-20z" fill="#ffc96f"/>'+c(196,95,7,G)+c(214,42,10,R),
+s1:r(36,26,120,88,W,10)+[0,1,2,3,4,5,6,7,8,9].map(i=>r(50+i*9.5,40,[3,6,2,5,3,7,2,4,6,3][i],48,N,0)).join('')+r(58,96,76,7,'#b9b5a8')+l('M26 64h140',R,4)+'<path d="M176 42h32l12 22-12 20h-32z" fill="var(--c)"/>'+r(186,80,18,42,B,6),
+s2:'<path d="M40 8h100v118l-10-8-10 8-10-8-10 8-10-8-10 8-10-8-10 8-10-8-10 8z" fill="#eef3ff"/>'+[24,40,56].map(y=>r(54,y,42,7,'#b9b5a8')+r(110,y,18,7,N)).join('')+t(90,98,'₹206',25,'#137a60')+r(154,24,66,28,B,9)+t(187,44,'UPI',15,N)+r(154,60,66,28,D,9)+t(187,80,'Cash',15,W)+r(154,96,66,28,D,9)+t(187,116,'Card',15,W),
+s3:r(20,62,140,6,'#7b7e8a',3)+r(20,120,140,6,'#7b7e8a',3)+box(28,34)+box(70,34)+box(28,92)+box(70,92)+box(112,92)+`<rect x="113" y="35" width="32" height="26" rx="3" fill="none" stroke="#9a9da8" stroke-width="2" stroke-dasharray="5 4"/>`+c(196,72,28,M)+t(196,81,'46',25,N)+l('M154 40q28-14 38 0',G,4)};
+const arrow='<svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg>';
 const apps=[
-{id:'marketvedapro',k:'marketveda',n:'MarketVedaPro',s:'Stocks, IPOs and gold',u:'https://marketvedapro.com/#today',h:'See the whole Indian market in one app',p:'Check share prices, find out which stocks rose and fell the most, follow every IPO from opening to allotment, and see gold and silver rates. You can look around without signing up.',alt:'Top gainers and losers list',
- st:[['m1','See what moved today','Nifty, Sensex, top gainers and top losers are on the first screen.'],['m2','Search any stock','Type a name to see its price, chart and key figures.'],['m3','Follow IPOs and gold','See IPO dates, check allotment for the whole family, and view gold and silver rates.']],
- a:['F&O lot sizes','Watchlist','Market news','Alerts','Ask Arth AI helper'],note:'For information and learning only. Not buy or sell advice, and not SEBI-registered.'},
-{id:'cvbuddypro',k:'cvbuddy',n:'CVBuddyPro',s:'Resumes and interviews',u:'https://cvbuddypro.com',h:'Make a strong resume and prepare for the interview',p:'Fill in your details, choose a template and get a clean resume. The app scores it the way company software (ATS) reads it, tells you what to fix, and then helps you practise for the interview.',alt:'CVBuddyPro opening screen',
- st:[['c1','Build your resume','Add your details and choose from 110 templates. AI helps you write better lines.'],['c2','Check your score','Get a score out of 100, with the exact points to improve.'],['c3','Practise and apply','Do mock interviews with instant feedback and find jobs that match you.']],
- a:['Cover letters','Portfolio website','LinkedIn help','Salary insights','Job tracker']},
-{id:'leadagent',k:'leadagent',n:'Lead Agent',s:'Find new clients',u:'https://leadagentindia.com',h:'Find shops that need a website, and message them',p:'Made for people who build websites. It finds clinics, hotels, gyms and shops near you that have no website, gives you their real phone numbers from Google, and writes the first WhatsApp message for you.',alt:'Radar of nearby shops without a website',
- st:[['l1','Choose the area','Pick a business type and a place. You see only real businesses from Google.'],['l2','Get the message ready','A short message is written for each shop, in Telugu or English. You can edit it.'],['l3','Send and follow up','One tap opens WhatsApp. Replies and interested shops stay in one list.']],
- a:['Real phone numbers','Telugu and English','You approve every message','Works on phones'],note:'Searching needs your own Google API key.'},
-{id:'shopdesk',k:'shopdesk',n:'ShopDesk',s:'Shop billing and stock',u:'https://medibillindia.com',h:'Make bills fast and always know your stock',p:'Billing for medical shops, kirana, clothing, restaurants, mobile shops and more. Add the items, take payment and print the bill. Every sale is taken out of your stock, so you know what is left.',alt:'Example medical shop bill',
- st:[['s1','Scan or type the item','Use the phone camera or a barcode scanner, or type and pick a suggestion.'],['s2','Take the payment','Choose UPI, cash or card. Print the bill or send it on WhatsApp.'],['s3','Stock updates itself','Each bill reduces the count. You get low-stock and expiry alerts.']],
- a:['GST invoice','Your logo on the bill','Thermal printer','Sales dashboard','Telugu and English']}];
-document.getElementById('phones').innerHTML=apps.map(a=>`<a class="go" href="${a.u}"><div class="scr"><img src="img/${a.k}-phone.jpg" width="484" height="992" alt=""></div><img class="ic" src="img/${a.k}.png" width="68" height="68" alt=""><b>${a.n}</b><span>${a.s}</span><div class="open">Open ${arrow}</div></a>`).join('');
-document.getElementById('apps').innerHTML=apps.map(a=>`<section class="app" id="${a.id}"><div class="intro"><div><div class="name"><img src="img/${a.k}.png" width="48" height="48" alt="">${a.n}</div><h2>${a.h}</h2><p>${a.p}</p><a class="btn" href="${a.u}">Open ${a.n} ${arrow}</a></div><a class="pic" href="${a.u}" aria-label="Open ${a.n}"><img src="img/${a.k}-close.jpg" width="458" height="300" alt="${a.alt}"></a></div><ol class="steps">${a.st.map(([d,h,p])=>`<li><svg viewBox="0 0 240 140" aria-hidden="true">${draw[d]}</svg><h3>${h}</h3><p>${p}</p></li>`).join('')}</ol><ul class="also">${a.a.map(x=>`<li>${x}</li>`).join('')}</ul>${a.note?`<p class="note">${a.note}</p>`:''}</section>`).join('');
+{c:'mv',id:'marketvedapro',k:'marketveda',n:'MarketVedaPro',s:'Stocks, IPOs and gold',u:'https://marketvedapro.com/#today',h:'The Indian market, clear and simple',p:'Follow shares, IPOs, F&O and gold rates in one free app. You can look around without signing up.',size:[600,1067],
+ shots:[['mv-today','Today','Nifty, Sensex and the biggest rises and falls, on one screen.'],['mv-ipos','IPOs','Every open and upcoming IPO with price, lot size and last date.'],['mv-allotment','Allotment check','Check whether your family got the IPO shares.'],['mv-gold','Gold and silver','24K, 22K and silver rates, by gram or for your city.'],['mv-fno','F&O','Lot sizes, the cost of one lot and the option chain.'],['mv-markets','Markets','All the main indexes together, and how each one moved.']],note:'For information and learning only. Not buy or sell advice, and not SEBI-registered.'},
+{c:'cv',id:'cvbuddypro',k:'cvbuddy',n:'CVBuddyPro',s:'Resumes and interviews',u:'https://cvbuddypro.com',h:'From your first resume to the interview',p:'Make a resume, check its score, find jobs and practise your answers, with AI help at each step.',size:[600,867],
+ shots:[['cv-templates','Templates','Pick a design. There are 110, from simple to executive.'],['cv-resume-builder','Resume builder','Start from your LinkedIn details, or fill it in step by step.'],['cv-ats-score','ATS check','See how company software reads your resume, and what to fix.'],['cv-job-finder','Job finder','Get job searches that match your role and skills.'],['cv-interview-prep','Interview practice','Practise questions made from your resume, with feedback.']]},
+{c:'la',id:'leadagent',k:'leadagent',n:'Lead Agent',s:'Find new clients',u:'https://leadagentindia.com',h:'Find shops that need a website',p:'For people who build websites. It finds nearby businesses without one and helps you message them on WhatsApp.',img:'la-home',
+ st:[['l1','Choose the area','Pick a business type and a place. It shows real clinics, hotels, gyms and shops from Google, with phone numbers.'],['l2','Get the message ready','A short message is written for each shop, in Telugu or English. You can change any word.'],['l3','Send and follow up','One tap opens WhatsApp. Replies and interested shops stay in one list.']],note:'Searching needs your own Google API key.'},
+{c:'sd',id:'shopdesk',k:'shopdesk',n:'ShopDesk',s:'Shop billing and stock',u:'https://medibillindia.com',h:'Fast bills, and stock that counts itself',p:'For medical shops, kirana, clothing, restaurants, mobile shops and more. In Telugu and English.',img:'sd-home',
+ st:[['s1','Scan or type the item','Use the phone camera or a barcode scanner, or type and pick a suggestion.'],['s2','Take the payment','Choose UPI, cash or card. Print a GST bill with your logo, or send it on WhatsApp.'],['s3','Stock updates itself','Each bill reduces the count, and you get low-stock and expiry alerts.']]}];
+document.getElementById('tiles').innerHTML=apps.map(a=>`<a class="tile ${a.c}" href="${a.u}"><img src="img/${a.k}.png" width="72" height="72" alt=""><b>${a.n}</b><span>${a.s}</span><i>Open ${arrow}</i></a>`).join('');
+document.getElementById('apps').innerHTML=apps.map(a=>`<section class="app ${a.c}" id="${a.id}"><div class="w"><div class="intro"><div><div class="name"><img src="img/${a.k}.png" width="48" height="48" alt="">${a.n}</div><h2>${a.h}</h2><p>${a.p}</p></div><a class="btn" href="${a.u}">Open ${a.n} ${arrow}</a></div>${a.shots?`<div class="shots" tabindex="0" role="group" aria-label="${a.n} screens">${a.shots.map(([f,t,d])=>`<figure><img src="img/${f}.webp" width="${a.size[0]}" height="${a.size[1]}" alt="${a.n}: ${t}"><figcaption><b>${t}</b>${d}</figcaption></figure>`).join('')}</div><div class="nav"><button type="button" data-d="-1" aria-label="Previous screens"><svg class="ar" viewBox="0 0 20 20"><path d="M16 10H4M9 5l-5 5 5 5"/></svg></button><button type="button" data-d="1" aria-label="More screens">${arrow}</button></div>`:`<div class="how"><img src="img/${a.img}.webp" width="484" height="980" alt="${a.n} on a phone"><ol class="st">${a.st.map(([d,t,p])=>`<li><svg viewBox="0 0 240 140" aria-hidden="true">${draw[d]}</svg><div><b>${t}</b><p>${p}</p></div></li>`).join('')}</ol></div>`}${a.note?`<p class="note">${a.note}</p>`:''}</div></section>`).join('');
+const calm=matchMedia('(prefers-reduced-motion:reduce)');
+document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>{const s=b.closest('.w').querySelector('.shots');s.scrollBy({left:b.dataset.d*s.clientWidth*.75,behavior:calm.matches?'auto':'smooth'})});
 }</script>
 </body></html>
